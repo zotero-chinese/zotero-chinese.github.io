@@ -1,0 +1,941 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>Zotero 中文社区</title>
+        <link>https://zotero-chinese.com/</link>
+        <description>Zotero 中文社区提供 Zotero 中文使用手册、插件商店国内镜像、中文 CSL 参考文献样式、转换器与社区博客动态。</description>
+        <lastBuildDate>Sat, 05 Dec 2026 13:30:54 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>zh-CN</language>
+        <image>
+            <title>Zotero 中文社区</title>
+            <url>https://zotero-chinese.com/logo.png</url>
+            <link>https://zotero-chinese.com/</link>
+        </image>
+        <copyright>Copyright © 2018-present Zotero 中文社区及贡献者</copyright>
+        <item>
+            <title><![CDATA[百度翻译接口申请和配置]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/baidu</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/baidu</guid>
+            <pubDate>Tue, 01 Dec 2026 04:54:30 GMT</pubDate>
+            <description><![CDATA[百度翻译接口申请和配置：百度翻译和垂直领域翻译免费额度：]]></description>
+            <author>Northword</author>
+            <author>zy557</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[「知网」转换器现由中文社区维护，请通过「茉莉花」插件更新转换器]]></title>
+            <link>https://zotero-chinese.com/blog/posts/update-your-cnki-translator</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/blog/posts/update-your-cnki-translator</guid>
+            <pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[「知网」转换器现由中文社区维护，请通过「茉莉花」插件更新转换器：2026 年 11 月 25 日，Zotero 官方正式停止了对 CNKI 转换器（translator）的维护支持，现该转换器由中文社区维护 [^1]。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Better BibTeX]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/better-bibtex</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/better-bibtex</guid>
+            <pubDate>Mon, 02 Nov 2026 13:24:46 GMT</pubDate>
+            <description><![CDATA[Better BibTeX：Better BibTeX (BBT) 插件可帮助管理参考文献数据，主要配合 LaTeX、Markdown 等围绕文本文件的工具链。]]></description>
+            <author>YDX-2147483647</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Scholar Sketch 使用指南]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/scholar-sketch</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/scholar-sketch</guid>
+            <pubDate>Sun, 25 Oct 2026 14:08:09 GMT</pubDate>
+            <description><![CDATA[Scholar Sketch 使用指南：Scholar Sketch 是 Zotero 的 Markdown 笔记与可视化白板插件。你可以一边阅读文献，一边撰写 Markdown 笔记，再把文献、批注和想法放到白板上，通过分组与连线整理思路。]]></description>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[数据与文件的同步]]></title>
+            <link>https://zotero-chinese.com/user-guide/sync</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/sync</guid>
+            <pubDate>Fri, 09 Oct 2026 03:27:21 GMT</pubDate>
+            <description><![CDATA[数据与文件的同步：我们在这里把同步分为「数据的同步」和「文件的同步」。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+            <author>可口可乐</author>
+            <author>Chikit-L</author>
+            <author>Roland</author>
+        </item>
+        <item>
+            <title><![CDATA[Refolio]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/refolio</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/refolio</guid>
+            <pubDate>Sun, 20 Sep 2026 12:31:13 GMT</pubDate>
+            <description><![CDATA[Refolio：Refolio 是面向 Zotero 10 的期刊评级、文献图谱和阅读辅助插件，也是 Ethereal Style 的完全开源分支，插件代码已完整迁移至 TypeScript。]]></description>
+            <author>NebulaRaven</author>
+        </item>
+        <item>
+            <title><![CDATA[Magic for Zotero]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/magic</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/magic</guid>
+            <pubDate>Wed, 19 Aug 2026 08:25:18 GMT</pubDate>
+            <description><![CDATA[Magic for Zotero：Magic for Zotero 是一款付费的全文翻译插件，不过你可以免费七天全功能试用。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[常见问题]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/questions</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/questions</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Zotero 常见问题 —— Zotero 中文社区提供 Zotero 中文教程、插件下载、中文 CSL 样式与转换器，帮助中文用户快速上手 Zotero 文献管理软件。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[腾讯翻译接口申请和配置]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/tencent</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/tencent</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[腾讯翻译接口申请和配置：腾讯翻译每月 500W 免费额度，非常适合大批量的文献全文翻译：]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 插件市场插件]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/zotero-addons</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/zotero-addons</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Zotero 插件市场插件：这是一个用于在 Zotero 内浏览和安装插件的插件，简化插件管理和安装过程。用户可以通过该插件可以方便地查找、安装和更新 Zotero 插件。]]></description>
+            <author>Chikit-L</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Better Notes]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/better-notes</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/better-notes</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Better Notes：Zotero Better Notes 是由 @windingwind 开发的，用于文献管理软件 Zotero 的笔记插件。它完全开源、免费，支持双链笔记，支持 Markdown 与标记语言，深度集成了文献管理与阅读功能。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+            <author>可口可乐</author>
+            <author>jiaojiaodubai</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[茉莉花]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/jasminum</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/jasminum</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[茉莉花：与国内的文献管理软件相比，原生的 Zotero 对中文网站的抓取能力较为有限。但是得益于开源社区的维护，我们可以通过第三方中文转换器库 GitHub.com/l0o0/translatorsCN 极大的提高其中文文献抓取能力。 该库的主要维护者还开发了插件 Jasminum - 茉莉花 来继]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+            <author>可口可乐</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Linter for Zotero]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/linter</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/linter</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Linter for Zotero：这个插件用来规范条目的字段数据，以在引用参考文献的时候可以生成正确的、规范的参考文献表。]]></description>
+            <author>Northword</author>
+            <author>YDX-2147483647</author>
+            <author>Chikit-L</author>
+            <author>可口可乐</author>
+            <author>jiaojiaodubai</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Ethereal Style for Zotero]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/style</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/style</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Ethereal Style for Zotero：这是一个多彩的插件，用于增强 Zotero 的界面功能，让您享受阅读文献的乐趣！]]></description>
+            <author>Chikit-L</author>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[蒲公英]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/tara</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/tara</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[蒲公英：Tara 是一个用于备份和恢复 Zotero 配置的插件，支持备份：]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[阿里翻译接口申请及配置]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/aliyun</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/aliyun</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[阿里翻译接口申请及配置：打开 阿里翻译 页面，点击立即开通，在登录页面，使用支付宝扫码登录。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[DeepL 接口申请及配置]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/deepl</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/deepl</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[DeepL 接口申请及配置：DeepL api 免费版包括：]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero Attanger 插件使用指南]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/zotero-attanger</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/zotero-attanger</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Zotero Attanger 插件使用指南：Zotero Attanger 是一款专为 Zotero 7 设计的附件管理插件，旨在替代不再支持 Zotero 7 的 ZotFile 插件。它提供了更强大的附件管理功能，支持多设备同步和自定义规则，适合需要定制化管理文献附件的用户。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+        </item>
+        <item>
+            <title><![CDATA[Translate for Zotero]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Translate for Zotero：Zotero PDF Translate 是由 @windingwind 开发的，用于文献管理软件 Zotero 的翻译插件。它完全开源、免费，主要功能有：]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[DeepLx 项目]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/deeplx</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/deeplx</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[DeepLx 项目：由于各种原因，在国内注册 DeepL 的免费计划都十分困难。于是出现了 DeepLX 项目，该项目可让用户在不注册账号的前提下，使用 DeepL 作为翻译服务。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[Awesome GPT for Zotero]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/zotero-gpt</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/zotero-gpt</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Awesome GPT for Zotero：Awesome GPT for Zotero 是一个由 MuiseDestiny 创建的开源 Zotero 插件。这个插件使得用户能够通过命令标签使用 Meet API，进一步增强 Zotero 与 GPT 模型（包括 gpt-3.5-turbo 和 g]]></description>
+            <author>Chikit-L</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[微软翻译接口申请及配置]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/microsoft</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/microsoft</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[微软翻译接口申请及配置：点击「免费试用 Azure」，会提示你登录微软账号，如果你没有账号，可以申请一个后再登录。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[SciHub]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/zotero-scihub</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/zotero-scihub</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[SciHub：这是 Zotero 的一个插件，会自动从 Sci-Hub 上为带有 DOI 的条目自动下载 PDF 格式的论文文件。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+            <author>可口可乐</author>
+            <author>jiaojiaodubai</author>
+            <author>syt</author>
+        </item>
+        <item>
+            <title><![CDATA[ZotMoov]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/zotmoov</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/zotmoov</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[ZotMoov：用于管理 Zotero 7 的文献附件，它支持以下功能：]]></description>
+            <author>Morimiue</author>
+            <author>Northword</author>
+            <author>可口可乐</author>
+        </item>
+        <item>
+            <title><![CDATA[小牛翻译接口申请及配置]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/niutrans</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/niutrans</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[小牛翻译接口申请及配置：小牛翻译团队源自东北大学 NLP 实验室，深耕自然语言处理领域数十年，支持 454 种语言互译，拥有极速响应、高并发、高精度的翻译特性，可满足论文、文献等科研场景以及各类行业的翻译需求，面向科研用户提供稳定的翻译 API 服务。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[火山翻译接口申请及配置]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/translate/volcengine</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/translate/volcengine</guid>
+            <pubDate>Fri, 14 Aug 2026 13:06:26 GMT</pubDate>
+            <description><![CDATA[Zotero 火山翻译接口申请及配置 —— Zotero 中文社区提供 Zotero 中文教程、插件下载、中文 CSL 样式与转换器，帮助中文用户快速上手 Zotero 文献管理软件。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[在 Word 中把引注链接到参考文献表]]></title>
+            <link>https://zotero-chinese.com/user-guide/misc/link-citation-to-bibliography</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/misc/link-citation-to-bibliography</guid>
+            <pubDate>Wed, 06 May 2026 15:24:02 GMT</pubDate>
+            <description><![CDATA[在 Word 中把引注链接到参考文献表：建立引注（citation）与参考文献表（bibliography）之间的单向超链接，类似于 endnotes 的「Link in-text citations to references in the bibliography」。]]></description>
+            <author>Northword</author>
+            <author>Syize</author>
+        </item>
+        <item>
+            <title><![CDATA[编辑条目]]></title>
+            <link>https://zotero-chinese.com/user-guide/edit-items</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/edit-items</guid>
+            <pubDate>Tue, 14 Apr 2026 23:50:29 GMT</pubDate>
+            <description><![CDATA[编辑条目：使用 Zotero（或任何其他参考文献管理器）进行引用时，在将项目保存到库中后，应始终检查项目的准确性。]]></description>
+            <author>Northword</author>
+            <author>YDX-2147483647</author>
+            <author>SwitWu</author>
+            <author>Chikit-L</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Plugin Store Now Available in English]]></title>
+            <link>https://zotero-chinese.com/blog/posts/english-version-for-plugin-market</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/blog/posts/english-version-for-plugin-market</guid>
+            <pubDate>Fri, 06 Mar 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[Plugin Store Now Available in English：We are thrilled to see that the Zotero Plugin Store, maintained by our Chinese community, has become a valuable ]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[阅读文献、添加笔记]]></title>
+            <link>https://zotero-chinese.com/user-guide/take-notes</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/take-notes</guid>
+            <pubDate>Mon, 16 Feb 2026 02:45:08 GMT</pubDate>
+            <description><![CDATA[阅读文献、添加笔记：此章节尚未根据 Zotero 7 更新，界面或操作逻辑若有不一致请以实际为准。]]></description>
+            <author>Northword</author>
+            <author>SwitWu</author>
+            <author>wolfpan</author>
+        </item>
+        <item>
+            <title><![CDATA[关于 Word 引用的各种问题]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/word-addon</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/word-addon</guid>
+            <pubDate>Sat, 24 Jan 2026 13:55:15 GMT</pubDate>
+            <description><![CDATA[关于 Word 引用的各种问题：本页面整理了一些使用字处理插件常遇到的一些问题，你可以在右侧大纲栏（部分窄屏设备也可能在顶部「页面导航」）快速定位到你需要的内容。]]></description>
+            <author>Northword</author>
+            <author>windingwind</author>
+            <author>ShareStuff</author>
+            <author>Chikit-L</author>
+            <author>可口可乐</author>
+            <author>zepinglee</author>
+            <author>jiaojiaodubai</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[在 Word 中插入参考文献]]></title>
+            <link>https://zotero-chinese.com/user-guide/ms-word-plugin</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/ms-word-plugin</guid>
+            <pubDate>Sat, 24 Jan 2026 13:55:15 GMT</pubDate>
+            <description><![CDATA[在 Word 中插入参考文献：这些是使用 Zotero for MS Office Word 插件的说明。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 8 正式发布！]]></title>
+            <link>https://zotero-chinese.com/blog/posts/zotero-8</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/blog/posts/zotero-8</guid>
+            <pubDate>Fri, 23 Jan 2026 16:00:00 GMT</pubDate>
+            <description><![CDATA[Zotero 8 正式发布！：该博文翻译和改编自 Zotero 官方博客，原始链接为：Zotero 8 - Zotero blog]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[CSL 介绍]]></title>
+            <link>https://zotero-chinese.com/csl-dev-guide/primer</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/csl-dev-guide/primer</guid>
+            <pubDate>Tue, 14 Oct 2025 08:50:50 GMT</pubDate>
+            <description><![CDATA[CSL 介绍：本节是对 Citation Style Language（CSL）的简单介绍，CSL 是一种基于 XML 的开放 (开源) 语言，用于描述引注和参考文献表的格式。对 CSL 更技术性、更深入的说明见 CSL 规范。]]></description>
+            <author>Northword</author>
+            <author>jiaojiaodubai</author>
+            <author>YDX-2147483647</author>
+        </item>
+        <item>
+            <title><![CDATA[安装]]></title>
+            <link>https://zotero-chinese.com/user-guide/install</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/install</guid>
+            <pubDate>Thu, 05 Jun 2025 07:05:56 GMT</pubDate>
+            <description><![CDATA[安装：请在 Zotero 官网 ，在页面左边下载对应自己操作系统的 Zotero 安装包。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>l0o0</author>
+            <author>Chikit-L</author>
+            <author>jiaojiaodubai</author>
+        </item>
+        <item>
+            <title><![CDATA[移动端]]></title>
+            <link>https://zotero-chinese.com/user-guide/mobile</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/mobile</guid>
+            <pubDate>Thu, 05 Jun 2025 07:05:56 GMT</pubDate>
+            <description><![CDATA[移动端：官方已经发布了 Zotero for iOS，并且支持支持 WebDAV 同步，iOS 端的设置相对比较简单，只需要登录 Zotero 账户和完成 WebDAV 网盘设置即可。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[在 WPS 中插入参考文献]]></title>
+            <link>https://zotero-chinese.com/user-guide/wps-plugin</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/wps-plugin</guid>
+            <pubDate>Thu, 29 May 2025 01:34:26 GMT</pubDate>
+            <description><![CDATA[在 WPS 中插入参考文献：在 WPS 中使用插件参考文献，目前有两种方法：]]></description>
+            <author>Northword</author>
+            <author>Liu8Can</author>
+            <author>bigben446</author>
+            <author>Chikit-L</author>
+            <author>l0o0</author>
+            <author>Linxzh</author>
+        </item>
+        <item>
+            <title><![CDATA[CSL 1.0.2 规范]]></title>
+            <link>https://zotero-chinese.com/csl-dev-guide/specification</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/csl-dev-guide/specification</guid>
+            <pubDate>Sun, 25 May 2025 05:26:19 GMT</pubDate>
+            <description><![CDATA[CSL 1.0.2 规范：主要作者：Rintze M. Zelle, PhD、 Brenton M. Wiernik、Frank G. Bennett, Jr.、 Bruce D’Arcus、Denis Maier]]></description>
+            <author>Northword</author>
+            <author>jiaojiaodubai</author>
+        </item>
+        <item>
+            <title><![CDATA[术语对照表]]></title>
+            <link>https://zotero-chinese.com/csl-dev-guide/glossary</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/csl-dev-guide/glossary</guid>
+            <pubDate>Fri, 23 May 2025 07:12:07 GMT</pubDate>
+            <description><![CDATA[术语对照表：以下按照在文中出现的顺序罗列了本文翻译时对某些术语采取的译法，并给出其基本解释，便于读者对照理解。这些术语可能比较少见，或在本文中有特定的含义，其他涉及技术背景的术语已经在正文中给出解释，此处不再赘述。]]></description>
+            <author>Northword</author>
+            <author>jiaojiaodubai</author>
+        </item>
+        <item>
+            <title><![CDATA[CSL 中文文档]]></title>
+            <link>https://zotero-chinese.com/csl-dev-guide/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/csl-dev-guide/</guid>
+            <pubDate>Sat, 03 May 2025 14:29:24 GMT</pubDate>
+            <description><![CDATA[CSL 中文文档：此文档是对 CSL 英文文档 的翻译。它最初由 ZMAlt 维护并发布于 CSL-chinese documentation，后来 Zotero Chinese 社区接管了维护工作。]]></description>
+            <author>Northword</author>
+            <author>jiaojiaodubai</author>
+        </item>
+        <item>
+            <title><![CDATA[XML 基础]]></title>
+            <link>https://zotero-chinese.com/csl-dev-guide/xml-basic</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/csl-dev-guide/xml-basic</guid>
+            <pubDate>Sat, 03 May 2025 14:29:24 GMT</pubDate>
+            <description><![CDATA[XML 基础：CSL 是基于 XML 的，如果你不熟悉 XML，本章将带你了解编辑 CSL 样式及其本地化文件所需的 XML 基础知识。]]></description>
+            <author>Northword</author>
+            <author>jiaojiaodubai</author>
+        </item>
+        <item>
+            <title><![CDATA[抓取文献条目信息的常见问题]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/update-translators</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/update-translators</guid>
+            <pubDate>Fri, 02 May 2025 13:10:25 GMT</pubDate>
+            <description><![CDATA[抓取文献条目信息的常见问题：本页面整理了一些抓取文献条目信息相关问题，你可以在右侧大纲栏（部分窄屏设备也可能在顶部「页面导航」）或下面的目录快速定位到你需要的内容。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>Chikit-L</author>
+            <author>jiaojiaodubai</author>
+        </item>
+        <item>
+            <title><![CDATA[Emoji 变成黑白该如何解决]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/monochrome-emoji</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/monochrome-emoji</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[Emoji 变成黑白该如何解决：近期许多同学在系统更新后发现 Zotero 中 emoji 变成黑白了，初步判断这是由于系统更新出现的问题。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[校外访问抓取的问题]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/off-campus-access</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/off-campus-access</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[校外访问抓取的问题：本文整理了一些关于校外访问文献资源的常见问题及解决方法。你可以在右侧大纲栏（部分窄屏设备也可能在顶部「页面导航」）或下面的目录快速定位到你需要的内容。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+        </item>
+        <item>
+            <title><![CDATA[插件安装的常见问题]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/plugins</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/plugins</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[插件安装的常见问题：关于插件的安装方法与常用插件介绍，请参见 插件与功能扩展。]]></description>
+            <author>Northword</author>
+            <author>Maverick618</author>
+            <author>可口可乐</author>
+            <author>jiaojiaodubai</author>
+            <author>Chikit-L</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[从备份中恢复 Zotero 数据]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/restore-data-from-backup</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/restore-data-from-backup</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[从备份中恢复 Zotero 数据：本教程将指导您如何从各种备份中恢复 Zotero 数据，包括同步备份、手动备份、自动备份等多种情况。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+        </item>
+        <item>
+            <title><![CDATA[同步问题的常见问题]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/sync</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/sync</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[同步问题的常见问题：本页面整理了一些 Zotero 同步相关的问题及解决方法，你可以在右侧大纲栏（部分窄屏设备也可能在顶部「页面导航」）或下面的目录快速定位到你需要的内容。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+        </item>
+        <item>
+            <title><![CDATA[Feed]]></title>
+            <link>https://zotero-chinese.com/user-guide/feed</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/feed</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[Feed：Feed 是发现新研究的好方法。通过 Feed，您可以订阅来自期刊、网站、出版商、机构、研究小组或其他来源的更新，并快速查找新文章或作品。如果您在出版物的提要中找到想要保存并进一步阅读的项目，只需单击按钮即可将其添加到您的 Zotero 库中。]]></description>
+            <author>阿狸</author>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[从其他软件导入条目]]></title>
+            <link>https://zotero-chinese.com/user-guide/import-from-other-software</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/import-from-other-software</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[从其他软件导入条目：Zotero 无法直接导入 .enl 格式的 EndNote 库，因此第一步是从 EndNote 导出您的库为 XML 格式。]]></description>
+            <author>阿狸</author>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[首选项：高级设置]]></title>
+            <link>https://zotero-chinese.com/user-guide/misc/preference</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/misc/preference</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[首选项：高级设置：您可以通过 Zotero 中的首选项窗口编辑大多数 Zotero 设置。但是，Zotero 和 Zotero 连接器都支持额外的隐藏首选项。这些设置可能接受的测试较少和/或旨在用于更高级的用途。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[通过 VBA 在 WPS 中使用 Word 插件]]></title>
+            <link>https://zotero-chinese.com/user-guide/misc/wps-plugin-vba</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/misc/wps-plugin-vba</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[通过 VBA 在 WPS 中使用 Word 插件：Zotero Word 插件在 WPS 的使用操作与 Office Word 类似，因此不再展开说明，点击下方蓝字可查看 📝在 Word 中插入引文]]></description>
+            <author>windingwind</author>
+            <author>不秃燃的小老弟</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[组织、管理你的文献库]]></title>
+            <link>https://zotero-chinese.com/user-guide/organize-library</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/organize-library</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[组织、管理你的文献库：此章节尚未根据 Zotero 7 更新，界面或操作逻辑若有不一致请以实际为准。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>jiaojiaodubai</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[关于 Zotero 插件]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/about-plugin</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/about-plugin</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[关于 Zotero 插件：谈到 Zotero 插件，可能指的有三种东西：]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+            <author>可口可乐</author>
+            <author>Maverick618</author>
+            <author>jiaojiaodubai</author>
+            <author>windingwind</author>
+        </item>
+        <item>
+            <title><![CDATA[构建指南]]></title>
+            <link>https://zotero-chinese.com/contributing/build</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/contributing/build</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[构建指南：此页面记录了本项目的完整构建步骤，主要针对喜欢本地开发的同学。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[使用 GitHub Codespace 修改文档]]></title>
+            <link>https://zotero-chinese.com/contributing/github-codespace</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/contributing/github-codespace</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[使用 GitHub Codespace 修改文档：GitHub 代码空间是托管在云上的开发环境，这使得我们无需再安装 VS Code, Node.js 和 Git 等开发软件，就可以对文档进行维护编辑。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[快速开始]]></title>
+            <link>https://zotero-chinese.com/user-guide/quick-start</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/quick-start</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[快速开始：本节是 [quick start guide [Zotero Documentation]](https://www.zotero.org/support/quickstartguide) 的翻译。您也可以参阅其他内部章节以获得更多详细步骤指导。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[文档风格指南]]></title>
+            <link>https://zotero-chinese.com/contributing/markdown</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/contributing/markdown</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[文档风格指南：本文档旨在对于 Zotero 中文社区上发表文档的语言、版式、内容元素等方面提出可执行的要求，以便维持和改进文档的整体水平与可读性。]]></description>
+            <author>Northword</author>
+            <author>jiaojiaodubai</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[为什么使用 Zotero]]></title>
+            <link>https://zotero-chinese.com/user-guide/why-use-zotero</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/why-use-zotero</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[为什么使用 Zotero：本页部分内容翻译自 Zotero 官方首页 和 Why Zotero。]]></description>
+            <author>windingwind</author>
+            <author>Northword</author>
+            <author>汪汪</author>
+            <author>可口可乐</author>
+            <author>Mi Ramon</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[文档修改指南]]></title>
+            <link>https://zotero-chinese.com/contributing/wiki</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/contributing/wiki</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[文档修改指南：本文档使用 Markdown 语法编写，Markdown 文件存储在 GitHub 上，使用 VitePress 作为静态页面生成器，通过 GitHub Actions 自动构建网站，并托管在 Netlify 上。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[调试代码]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/development/debug</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/development/debug</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[调试代码：从「菜单栏」->「工具」->「开发者」->「Run JavaScript」打开界面。]]></description>
+            <author>windingwind</author>
+            <author>ShareStuff</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[引导脚本]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/bootstrap</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/bootstrap</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[引导脚本：引导脚本即 bootstrap.js，这是 Zotero 插件的入口脚本文件，此文件必须存在，否则插件将无法被安装。]]></description>
+            <author>windingwind</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 条目]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/item</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/item</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[Zotero 条目：Item（条目）是 Zotero 中的基础数据元素。条目根据类型又可分为普通条目 (regular item)，附件 (attachment item)，笔记 (note item) 和注释 (annotation item)。Zotero 中，小到一个 PDF 附件中的一条高亮]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[更多接口]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/more</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/more</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[更多接口：关于接口定义，请参见接口定义包：https://github.com/windingwind/zotero-types]]></description>
+            <author>Northword</author>
+            <author>rujinlong</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 事件机制]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/notify</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/notify</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[Zotero 事件机制：Notify 事件是 Zotero 内部的一种事件机制，在包括条目创建修改删除，文件打开关闭，标签页打开选中关闭，同步触发等情况下将发送 Notify 事件。]]></description>
+            <author>windingwind</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[使用社区模板]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/use-template/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/use-template/</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[使用社区模板：考虑到 Zotero 7 后续仍会有一次比较大的底层架构变更，因此该部分内容暂时挂起，开发者可参考仓库的自述文档来配置模板。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[添加条目]]></title>
+            <link>https://zotero-chinese.com/user-guide/add-items</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/add-items</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[添加条目：本节描述了在 Zotero 中添加条目（例如书籍、期刊文章、网页等）的各种方法。要了解有关添加附件（例如 PDF 或图像）的更多信息，请参阅 添加附件 页面。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+            <author>可口可乐</author>
+            <author>l0o0</author>
+            <author>Mi Ramon</author>
+            <author>Maple-YZ</author>
+            <author>阿狸</author>
+        </item>
+        <item>
+            <title><![CDATA[备份]]></title>
+            <link>https://zotero-chinese.com/user-guide/backup</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/backup</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[备份：我们强烈建议您定期备份 Zotero 数据目录。虽然同步是确保您可以在计算机发生问题时恢复库的好方法，但它并不能完全替代正确的备份：Zotero 服务器仅存储库的最新版本，并且只需要一个（可能是自动）同步以更改服务器副本（尽管可以从 Zotero 的自动备份恢复一些无意的更改）。]]></description>
+            <author>Chikit-L</author>
+            <author>Northword</author>
+            <author>可口可乐</author>
+        </item>
+        <item>
+            <title><![CDATA[引文的格式]]></title>
+            <link>https://zotero-chinese.com/user-guide/citation-styles</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/citation-styles</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[引文的格式：Zotero 使用 Citation Style Language 来生成引文格式，Zotero 官方提供了一组 CSL 样式，可以在 Zotero 内下载安装。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[添加附件]]></title>
+            <link>https://zotero-chinese.com/user-guide/add-attachments</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/add-attachments</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[添加附件：除了项目元数据、注释和标签之外，Zotero 还可以用于管理文件。本页面介绍了将文件添加到 Zotero 库的不同方式，以及如何存储和同步添加的文件。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[CAJ 文件转为 PDF 文件]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/caj2pdf</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/caj2pdf</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[CAJ 文件转为 PDF 文件：进入 资料库 - 打开更多- 选择想要转换的 caj 文件]]></description>
+            <author>Chikit-L</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[使用 Zotero bib 生成参考文献表]]></title>
+            <link>https://zotero-chinese.com/user-guide/create-bibliographies-via-zbib</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/create-bibliographies-via-zbib</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[使用 Zotero bib 生成参考文献表：Zotero bib 是 Zotero 官方维护的一个引文生成器，使用它，你可以不下载 Zotero，或不将条目导入 Zotero 库，即可生成对应的引用格式。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[自定义 Zotero 数据存储位置]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/custom-data-directory</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/custom-data-directory</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[自定义 Zotero 数据存储位置：Zotero 默认将所有文献条目、PDF、批注、笔记等存储在系统默认的「数据文件夹/Data Directory」（如 Windows 下的 C:\Users\ \Zotero）。如果需要将数据迁移到其他位置（例如硬盘的其他分区），可以在设置里选择新的存储目录。]]></description>
+            <author>可口可乐</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[“获取更多样式”打不开怎么办]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/get-more-style-cannot-open</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/get-more-style-cannot-open</guid>
+            <pubDate>Fri, 02 May 2025 09:28:54 GMT</pubDate>
+            <description><![CDATA[“获取更多样式”打不开怎么办：近期许多同学在添加引文格式的时候，却发现 Zotero 内部 获取更多样式 点了但是却一直没有反应，可以通过尝试以下三种方法解决问题：]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 7 与 Zotero Beta]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/zotero-7-beta-versions</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/zotero-7-beta-versions</guid>
+            <pubDate>Tue, 15 Apr 2025 12:58:12 GMT</pubDate>
+            <description><![CDATA[Zotero 7 与 Zotero Beta：Zotero 7 正式版已经发布，我们强烈建议绝大部分用户使用稳定的正式版 Zotero，而不是 Beta 版本。安装或升级 Zotero 7 正式版请阅读：你好，Zotero 7。]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>X木林森 Z2.3</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[参与指南]]></title>
+            <link>https://zotero-chinese.com/contributing/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/contributing/</guid>
+            <pubDate>Tue, 03 Dec 2024 06:50:25 GMT</pubDate>
+            <description><![CDATA[参与指南：Zotero 中文社区是一个由志愿者组成的开源项目，它依赖于其用户和开发者社区的支持。您的帮助将对 Zotero 中文生态的现在和未来发挥着重要作用。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[如何解决 Zotero 中 pdf 文件图片上有黑色遮挡的问题]]></title>
+            <link>https://zotero-chinese.com/user-guide/faqs/pdf-black-mask</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/faqs/pdf-black-mask</guid>
+            <pubDate>Sun, 11 Aug 2024 03:48:47 GMT</pubDate>
+            <description><![CDATA[如何解决 Zotero 中 pdf 文件图片上有黑色遮挡的问题：部分同学在使用 Zotero 官方阅读器阅读 pdf 的时候，可能会碰到图片出现黑色遮挡的情况。]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[群组]]></title>
+            <link>https://zotero-chinese.com/user-guide/group</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/group</guid>
+            <pubDate>Sun, 11 Aug 2024 03:48:47 GMT</pubDate>
+            <description><![CDATA[群组：群组的条目和附件同步均能且仅能通过 Zotero 官方同步服务同步，因此在使用群组功能前，你必须登录 Zotero 账户，如果你没有登录，请阅读 同步 小节完成账号注册和登录。]]></description>
+            <author>阿狸</author>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 百科全书]]></title>
+            <link>https://zotero-chinese.com/user-guide/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/</guid>
+            <pubDate>Sun, 11 Aug 2024 03:48:47 GMT</pubDate>
+            <description><![CDATA[Zotero 百科全书：在 Zotero 使用过程中遇到问题，先上 Zotero 百科全书搜索一下！]]></description>
+            <author>Northword</author>
+            <author>可口可乐</author>
+            <author>jiaojiaodubai</author>
+            <author>l0o0</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[插件清单]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/manifest</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/manifest</guid>
+            <pubDate>Sun, 11 Aug 2024 03:48:47 GMT</pubDate>
+            <description><![CDATA[插件清单：manifest.json 是插件的清单文件，它是一个允许使用 // 撰写单行注释的、特殊的 JSON 文件。此文件必须存在，否则插件无效。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[通过 VSCode.dev 网站在线更改本文档]]></title>
+            <link>https://zotero-chinese.com/contributing/vscode-dev</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/contributing/vscode-dev</guid>
+            <pubDate>Sat, 10 Aug 2024 07:58:11 GMT</pubDate>
+            <description><![CDATA[通过 VSCode.dev 网站在线更改本文档：由于操作类似，我们推荐使用 GitHub Codespace 来代替这种方法，GitHub 代码空间配置更少，且可以在线预览。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[直接生成参考文献表]]></title>
+            <link>https://zotero-chinese.com/user-guide/create-bibliographies-within-zotero</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/create-bibliographies-within-zotero</guid>
+            <pubDate>Sat, 10 Aug 2024 07:58:11 GMT</pubDate>
+            <description><![CDATA[直接生成参考文献表：除了前述的在文字处理器中添加引文外，Zotero 也提供了直接导出参考文献表的方法：]]></description>
+            <author>Northword</author>
+            <author>Chikit-L</author>
+        </item>
+        <item>
+            <title><![CDATA[你好，Zotero 7]]></title>
+            <link>https://zotero-chinese.com/blog/posts/hello-zotero-7</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/blog/posts/hello-zotero-7</guid>
+            <pubDate>Thu, 08 Aug 2024 16:00:00 GMT</pubDate>
+            <description><![CDATA[你好，Zotero 7：我们非常高兴 Zotero 官方团队终于正式推送了近年来最大的更新：Zotero 7！]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 中文社区 - 新的征程]]></title>
+            <link>https://zotero-chinese.com/blog/posts/new-beginning</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/blog/posts/new-beginning</guid>
+            <pubDate>Wed, 31 Jul 2024 16:00:00 GMT</pubDate>
+            <description><![CDATA[Zotero 中文社区 - 新的征程：在过去的一段时间，我们在众多志愿者地帮助下，购买了域名 zotero-chinese.com，构建了网站，整合了很多 Zotero 相关的文档、资源，我们非常高兴地宣布，Zotero 中文社区进入了一个全新的阶段！]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[插件开发指南]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/</guid>
+            <pubDate>Sat, 27 Jul 2024 07:09:30 GMT</pubDate>
+            <description><![CDATA[插件开发指南：待完善，前托管于语雀的开发者文档主要针对 Zotero 6，鉴于插件在 Zotero 7 相对 Zotero 6 变动较大，因此插件开发者文档需要重写。]]></description>
+            <author>windingwind</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 首选项]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/preference</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/preference</guid>
+            <pubDate>Sat, 27 Jul 2024 07:09:30 GMT</pubDate>
+            <description><![CDATA[Zotero 首选项：Preference 是 Zotero 插件的一种持久化设置能力。与其他代码运行环境相同，变量在 Zotero 重启后会被重置，因此对于用户的设置等需要持久存储的变量，通过 Preference 来存取。]]></description>
+            <author>windingwind</author>
+            <author>ShareStuff</author>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero 转换器概述]]></title>
+            <link>https://zotero-chinese.com/translator-dev-guide/translators</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/translator-dev-guide/translators</guid>
+            <pubDate>Sat, 04 May 2024 07:56:54 GMT</pubDate>
+            <description><![CDATA[Zotero 转换器概述 —— Zotero 中文社区提供 Zotero 中文教程、插件下载、中文 CSL 样式与转换器，帮助中文用户快速上手 Zotero 文献管理软件。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[编写转换器]]></title>
+            <link>https://zotero-chinese.com/translator-dev-guide/coding</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/translator-dev-guide/coding</guid>
+            <pubDate>Sat, 04 May 2024 07:56:54 GMT</pubDate>
+            <description><![CDATA[Zotero 编写转换器 —— Zotero 中文社区提供 Zotero 中文教程、插件下载、中文 CSL 样式与转换器，帮助中文用户快速上手 Zotero 文献管理软件。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[转换器开发手册]]></title>
+            <link>https://zotero-chinese.com/translator-dev-guide/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/translator-dev-guide/</guid>
+            <pubDate>Sat, 04 May 2024 07:56:54 GMT</pubDate>
+            <description><![CDATA[转换器开发手册：HTML、JavaScript、CSS 选择器、正则表达式等。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[脚手架]]></title>
+            <link>https://zotero-chinese.com/translator-dev-guide/scaffold</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/translator-dev-guide/scaffold</guid>
+            <pubDate>Sat, 04 May 2024 07:56:54 GMT</pubDate>
+            <description><![CDATA[Zotero 脚手架 —— Zotero 中文社区提供 Zotero 中文教程、插件下载、中文 CSL 样式与转换器，帮助中文用户快速上手 Zotero 文献管理软件。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Easier Citation for Zotero]]></title>
+            <link>https://zotero-chinese.com/user-guide/plugins/easier-citation</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/user-guide/plugins/easier-citation</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[Easier Citation for Zotero —— Zotero 中文社区提供 Zotero 中文教程、插件下载、中文 CSL 样式与转换器，帮助中文用户快速上手 Zotero 文献管理软件。]]></description>
+            <author>Northword</author>
+            <author>l0o0</author>
+        </item>
+        <item>
+            <title><![CDATA[Locale File]]></title>
+            <link>https://zotero-chinese.com/csl-dev-guide/translating-locale-files</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/csl-dev-guide/translating-locale-files</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[Locale File：​ 这篇文档描述了如何帮助改进 CSL 样式的语言支持，主要是将 CSL locale file 翻译为需要的语言。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[快速开始]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/quick-start/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/quick-start/</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[快速开始：此节以官方插件示例 Make It Red 为例，说明 Zotero 插件的工作过程。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[参考]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[参考：此节记录了一些 Zotero 插件相关的文件规范和 API，请在左侧菜单中选择需要浏览的内容。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[侧载插件]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/development/sideloading</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/development/sideloading</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[侧载插件：Zotero 基于 Firefox，与其相同的，Zotero 侧载插件也有两种方式，分别是通过代理文件在启动时加载插件，和通过远程调试以临时插件的形式载入插件。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[i18n]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/localization</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/localization</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[i18n：Zotero 7 已全面使用 Fluent 作为本地化系统，请参考以下几个文档：]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[更新清单]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/update</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/update</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[更新清单：update.json 列出了插件各版本插件兼容的 Zotero 版本及插件的更新地址。]]></description>
+            <author>Northword</author>
+        </item>
+        <item>
+            <title><![CDATA[Zotero]]></title>
+            <link>https://zotero-chinese.com/plugin-dev-guide/reference/zotero</link>
+            <guid isPermaLink="false">https://zotero-chinese.com/plugin-dev-guide/reference/zotero</guid>
+            <pubDate>Sat, 04 May 2024 06:43:01 GMT</pubDate>
+            <description><![CDATA[Zotero —— Zotero 中文社区提供 Zotero 中文教程、插件下载、中文 CSL 样式与转换器，帮助中文用户快速上手 Zotero 文献管理软件。]]></description>
+            <author>Northword</author>
+        </item>
+    </channel>
+</rss>
