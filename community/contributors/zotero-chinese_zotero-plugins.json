@@ -1,0 +1,455 @@
+{
+  "repo": "zotero-chinese/zotero-plugins",
+  "generatedAt": "2026-12-12",
+  "totalContributions": 330,
+  "contributors": [
+    {
+      "name": "Northword",
+      "github": "northword",
+      "contributions": 170,
+      "avatar": "avatars/northword.png",
+      "url": "https://github.com/northword"
+    },
+    {
+      "name": "l0o0",
+      "github": "l0o0",
+      "contributions": 39,
+      "avatar": "avatars/l0o0.png",
+      "url": "https://github.com/l0o0"
+    },
+    {
+      "name": "syt2",
+      "github": "syt2",
+      "contributions": 24,
+      "avatar": "avatars/syt2.png",
+      "url": "https://github.com/syt2"
+    },
+    {
+      "name": "volatile-static",
+      "github": "volatile-static",
+      "contributions": 22,
+      "avatar": "avatars/volatile-static.png",
+      "url": "https://github.com/volatile-static"
+    },
+    {
+      "name": "lisontowind",
+      "github": "lisontowind",
+      "contributions": 3,
+      "avatar": "avatars/lisontowind.png",
+      "url": "https://github.com/lisontowind"
+    },
+    {
+      "name": "occasional16",
+      "github": "occasional16",
+      "contributions": 3,
+      "avatar": "avatars/occasional16.png",
+      "url": "https://github.com/occasional16"
+    },
+    {
+      "name": "wdcpclover",
+      "github": "wdcpclover",
+      "contributions": 3,
+      "avatar": "avatars/wdcpclover.png",
+      "url": "https://github.com/wdcpclover"
+    },
+    {
+      "name": "ANGJustinl",
+      "github": "ANGJustinl",
+      "contributions": 2,
+      "avatar": "avatars/ANGJustinl.png",
+      "url": "https://github.com/ANGJustinl"
+    },
+    {
+      "name": "Arthur-Lucifer",
+      "github": "Arthur-Lucifer",
+      "contributions": 2,
+      "avatar": "avatars/Arthur-Lucifer.png",
+      "url": "https://github.com/Arthur-Lucifer"
+    },
+    {
+      "name": "B3000Kcn",
+      "github": "B3000Kcn",
+      "contributions": 2,
+      "avatar": "avatars/B3000Kcn.png",
+      "url": "https://github.com/B3000Kcn"
+    },
+    {
+      "name": "ChenglongMa",
+      "github": "ChenglongMa",
+      "contributions": 2,
+      "avatar": "avatars/ChenglongMa.png",
+      "url": "https://github.com/ChenglongMa"
+    },
+    {
+      "name": "etShaw-zh",
+      "github": "etShaw-zh",
+      "contributions": 2,
+      "avatar": "avatars/etShaw-zh.png",
+      "url": "https://github.com/etShaw-zh"
+    },
+    {
+      "name": "mbs0221",
+      "github": "mbs0221",
+      "contributions": 2,
+      "avatar": "avatars/mbs0221.png",
+      "url": "https://github.com/mbs0221"
+    },
+    {
+      "name": "replynow20",
+      "github": "replynow20",
+      "contributions": 2,
+      "avatar": "avatars/replynow20.png",
+      "url": "https://github.com/replynow20"
+    },
+    {
+      "name": "samreading",
+      "github": "samreading",
+      "contributions": 2,
+      "avatar": "avatars/samreading.png",
+      "url": "https://github.com/samreading"
+    },
+    {
+      "name": "yilewang",
+      "github": "yilewang",
+      "contributions": 2,
+      "avatar": "avatars/yilewang.png",
+      "url": "https://github.com/yilewang"
+    },
+    {
+      "name": "1ywan",
+      "github": "1ywan",
+      "contributions": 1,
+      "avatar": "avatars/1ywan.png",
+      "url": "https://github.com/1ywan"
+    },
+    {
+      "name": "BlueBlueKitty",
+      "github": "BlueBlueKitty",
+      "contributions": 1,
+      "avatar": "avatars/BlueBlueKitty.png",
+      "url": "https://github.com/BlueBlueKitty"
+    },
+    {
+      "name": "BryceWG",
+      "github": "BryceWG",
+      "contributions": 1,
+      "avatar": "avatars/BryceWG.png",
+      "url": "https://github.com/BryceWG"
+    },
+    {
+      "name": "Chikit-L",
+      "github": "Chikit-L",
+      "contributions": 1,
+      "avatar": "avatars/Chikit-L.png",
+      "url": "https://github.com/Chikit-L"
+    },
+    {
+      "name": "Creling",
+      "github": "Creling",
+      "contributions": 1,
+      "avatar": "avatars/Creling.png",
+      "url": "https://github.com/Creling"
+    },
+    {
+      "name": "ET06731",
+      "github": "ET06731",
+      "contributions": 1,
+      "avatar": "avatars/ET06731.png",
+      "url": "https://github.com/ET06731"
+    },
+    {
+      "name": "GroundbreakerLhy",
+      "github": "GroundbreakerLhy",
+      "contributions": 1,
+      "avatar": "avatars/GroundbreakerLhy.png",
+      "url": "https://github.com/GroundbreakerLhy"
+    },
+    {
+      "name": "Infinity4B",
+      "github": "Infinity4B",
+      "contributions": 1,
+      "avatar": "avatars/Infinity4B.png",
+      "url": "https://github.com/Infinity4B"
+    },
+    {
+      "name": "Jarvis-Towne",
+      "github": "Jarvis-Towne",
+      "contributions": 1,
+      "avatar": "avatars/Jarvis-Towne.png",
+      "url": "https://github.com/Jarvis-Towne"
+    },
+    {
+      "name": "Kevin65536",
+      "github": "Kevin65536",
+      "contributions": 1,
+      "avatar": "avatars/Kevin65536.png",
+      "url": "https://github.com/Kevin65536"
+    },
+    {
+      "name": "MuiseDestiny",
+      "github": "MuiseDestiny",
+      "contributions": 1,
+      "avatar": "avatars/MuiseDestiny.png",
+      "url": "https://github.com/MuiseDestiny"
+    },
+    {
+      "name": "Qiujv",
+      "github": "Qiujv",
+      "contributions": 1,
+      "avatar": "avatars/Qiujv.png",
+      "url": "https://github.com/Qiujv"
+    },
+    {
+      "name": "TimeTrapzz",
+      "github": "TimeTrapzz",
+      "contributions": 1,
+      "avatar": "avatars/TimeTrapzz.png",
+      "url": "https://github.com/TimeTrapzz"
+    },
+    {
+      "name": "Visterainer",
+      "github": "Visterainer",
+      "contributions": 1,
+      "avatar": "avatars/Visterainer.png",
+      "url": "https://github.com/Visterainer"
+    },
+    {
+      "name": "WilliamsLiang",
+      "github": "WilliamsLiang",
+      "contributions": 1,
+      "avatar": "avatars/WilliamsLiang.png",
+      "url": "https://github.com/WilliamsLiang"
+    },
+    {
+      "name": "YanSH258",
+      "github": "YanSH258",
+      "contributions": 1,
+      "avatar": "avatars/YanSH258.png",
+      "url": "https://github.com/YanSH258"
+    },
+    {
+      "name": "aidecameron",
+      "github": "aidecameron",
+      "contributions": 1,
+      "avatar": "avatars/aidecameron.png",
+      "url": "https://github.com/aidecameron"
+    },
+    {
+      "name": "alansirius",
+      "github": "alansirius",
+      "contributions": 1,
+      "avatar": "avatars/alansirius.png",
+      "url": "https://github.com/alansirius"
+    },
+    {
+      "name": "annefou",
+      "github": "annefou",
+      "contributions": 1,
+      "avatar": "avatars/annefou.png",
+      "url": "https://github.com/annefou"
+    },
+    {
+      "name": "bact",
+      "github": "bact",
+      "contributions": 1,
+      "avatar": "avatars/bact.png",
+      "url": "https://github.com/bact"
+    },
+    {
+      "name": "ci-ke",
+      "github": "ci-ke",
+      "contributions": 1,
+      "avatar": "avatars/ci-ke.png",
+      "url": "https://github.com/ci-ke"
+    },
+    {
+      "name": "cookjohn",
+      "github": "cookjohn",
+      "contributions": 1,
+      "avatar": "avatars/cookjohn.png",
+      "url": "https://github.com/cookjohn"
+    },
+    {
+      "name": "david3684",
+      "github": "david3684",
+      "contributions": 1,
+      "avatar": "avatars/david3684.png",
+      "url": "https://github.com/david3684"
+    },
+    {
+      "name": "edwintuan",
+      "github": "edwintuan",
+      "contributions": 1,
+      "avatar": "avatars/edwintuan.png",
+      "url": "https://github.com/edwintuan"
+    },
+    {
+      "name": "federicotorrielli",
+      "github": "federicotorrielli",
+      "contributions": 1,
+      "avatar": "avatars/federicotorrielli.png",
+      "url": "https://github.com/federicotorrielli"
+    },
+    {
+      "name": "fkguo",
+      "github": "fkguo",
+      "contributions": 1,
+      "avatar": "avatars/fkguo.png",
+      "url": "https://github.com/fkguo"
+    },
+    {
+      "name": "gracefullight",
+      "github": "gracefullight",
+      "contributions": 1,
+      "avatar": "avatars/gracefullight.png",
+      "url": "https://github.com/gracefullight"
+    },
+    {
+      "name": "guaguastandup",
+      "github": "guaguastandup",
+      "contributions": 1,
+      "avatar": "avatars/guaguastandup.png",
+      "url": "https://github.com/guaguastandup"
+    },
+    {
+      "name": "j-cyoung",
+      "github": "j-cyoung",
+      "contributions": 1,
+      "avatar": "avatars/j-cyoung.png",
+      "url": "https://github.com/j-cyoung"
+    },
+    {
+      "name": "janbaykara",
+      "github": "janbaykara",
+      "contributions": 1,
+      "avatar": "avatars/janbaykara.png",
+      "url": "https://github.com/janbaykara"
+    },
+    {
+      "name": "justinfjx",
+      "github": "justinfjx",
+      "contributions": 1,
+      "avatar": "avatars/justinfjx.png",
+      "url": "https://github.com/justinfjx"
+    },
+    {
+      "name": "leegang",
+      "github": "leegang",
+      "contributions": 1,
+      "avatar": "avatars/leegang.png",
+      "url": "https://github.com/leegang"
+    },
+    {
+      "name": "leike0813",
+      "github": "leike0813",
+      "contributions": 1,
+      "avatar": "avatars/leike0813.png",
+      "url": "https://github.com/leike0813"
+    },
+    {
+      "name": "menyoung",
+      "github": "menyoung",
+      "contributions": 1,
+      "avatar": "avatars/menyoung.png",
+      "url": "https://github.com/menyoung"
+    },
+    {
+      "name": "occasional15",
+      "github": "occasional15",
+      "contributions": 1,
+      "avatar": "avatars/occasional15.png",
+      "url": "https://github.com/occasional15"
+    },
+    {
+      "name": "panhaoyu",
+      "github": "panhaoyu",
+      "contributions": 1,
+      "avatar": "avatars/panhaoyu.png",
+      "url": "https://github.com/panhaoyu"
+    },
+    {
+      "name": "qiwei-ma",
+      "github": "qiwei-ma",
+      "contributions": 1,
+      "avatar": "avatars/qiwei-ma.png",
+      "url": "https://github.com/qiwei-ma"
+    },
+    {
+      "name": "quertt",
+      "github": "quertt",
+      "contributions": 1,
+      "avatar": "avatars/quertt.png",
+      "url": "https://github.com/quertt"
+    },
+    {
+      "name": "sheny-bio",
+      "github": "sheny-bio",
+      "contributions": 1,
+      "avatar": "avatars/sheny-bio.png",
+      "url": "https://github.com/sheny-bio"
+    },
+    {
+      "name": "shlroland",
+      "github": "shlroland",
+      "contributions": 1,
+      "avatar": "avatars/shlroland.png",
+      "url": "https://github.com/shlroland"
+    },
+    {
+      "name": "steven-jianhao-li",
+      "github": "steven-jianhao-li",
+      "contributions": 1,
+      "avatar": "avatars/steven-jianhao-li.png",
+      "url": "https://github.com/steven-jianhao-li"
+    },
+    {
+      "name": "swcxito",
+      "github": "swcxito",
+      "contributions": 1,
+      "avatar": "avatars/swcxito.png",
+      "url": "https://github.com/swcxito"
+    },
+    {
+      "name": "taotaozsky2025-beep",
+      "github": "taotaozsky2025-beep",
+      "contributions": 1,
+      "avatar": "avatars/taotaozsky2025-beep.png",
+      "url": "https://github.com/taotaozsky2025-beep"
+    },
+    {
+      "name": "vvvastrong",
+      "github": "vvvastrong",
+      "contributions": 1,
+      "avatar": "avatars/vvvastrong.png",
+      "url": "https://github.com/vvvastrong"
+    },
+    {
+      "name": "wangqian06",
+      "github": "wangqian06",
+      "contributions": 1,
+      "avatar": "avatars/wangqian06.png",
+      "url": "https://github.com/wangqian06"
+    },
+    {
+      "name": "yhmtsai",
+      "github": "yhmtsai",
+      "contributions": 1,
+      "avatar": "avatars/yhmtsai.png",
+      "url": "https://github.com/yhmtsai"
+    },
+    {
+      "name": "yueneiqi",
+      "github": "yueneiqi",
+      "contributions": 1,
+      "avatar": "avatars/yueneiqi.png",
+      "url": "https://github.com/yueneiqi"
+    },
+    {
+      "name": "zzlb0224",
+      "github": "zzlb0224",
+      "contributions": 1,
+      "avatar": "avatars/zzlb0224.png",
+      "url": "https://github.com/zzlb0224"
+    }
+  ]
+}
