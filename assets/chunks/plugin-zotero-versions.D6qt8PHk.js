@@ -1,0 +1,1 @@
+function e(e){let t=new Set;for(let n of e)for(let e of n.targetZoteroVersion.split(`,`)){let n=e.trim();n&&t.add(n)}return[...t].sort((e,t)=>Number(e)-Number(t))}export{e as t};

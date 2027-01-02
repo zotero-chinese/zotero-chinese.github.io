@@ -1,0 +1,203 @@
+{
+  "repo": "l0o0/translators_CN",
+  "generatedAt": "2026-12-09",
+  "totalContributions": 840,
+  "contributors": [
+    {
+      "name": "jiaojiaodubai",
+      "github": "jiaojiaodubai",
+      "contributions": 465,
+      "avatar": "avatars/jiaojiaodubai.png",
+      "url": "https://github.com/jiaojiaodubai"
+    },
+    {
+      "name": "l0o0",
+      "github": "l0o0",
+      "contributions": 273,
+      "avatar": "avatars/l0o0.png",
+      "url": "https://github.com/l0o0"
+    },
+    {
+      "name": "yfdyh000",
+      "github": "yfdyh000",
+      "contributions": 35,
+      "avatar": "avatars/yfdyh000.png",
+      "url": "https://github.com/yfdyh000"
+    },
+    {
+      "name": "zepinglee",
+      "github": "zepinglee",
+      "contributions": 15,
+      "avatar": "avatars/zepinglee.png",
+      "url": "https://github.com/zepinglee"
+    },
+    {
+      "name": "wohenbushuang",
+      "github": "wohenbushuang",
+      "contributions": 10,
+      "avatar": "avatars/wohenbushuang.png",
+      "url": "https://github.com/wohenbushuang"
+    },
+    {
+      "name": "wanyzh",
+      "github": "wanyzh",
+      "contributions": 7,
+      "avatar": "avatars/wanyzh.png",
+      "url": "https://github.com/wanyzh"
+    },
+    {
+      "name": "kasc0206",
+      "github": "kasc0206",
+      "contributions": 5,
+      "avatar": "avatars/kasc0206.png",
+      "url": "https://github.com/kasc0206"
+    },
+    {
+      "name": "easyteacher",
+      "github": "easyteacher",
+      "contributions": 3,
+      "avatar": "avatars/easyteacher.png",
+      "url": "https://github.com/easyteacher"
+    },
+    {
+      "name": "ericCHxia",
+      "github": "ericCHxia",
+      "contributions": 3,
+      "avatar": "avatars/ericCHxia.png",
+      "url": "https://github.com/ericCHxia"
+    },
+    {
+      "name": "Liu8Can",
+      "github": "Liu8Can",
+      "contributions": 2,
+      "avatar": "avatars/Liu8Can.png",
+      "url": "https://github.com/Liu8Can"
+    },
+    {
+      "name": "TanGuangZhi",
+      "github": "TanGuangZhi",
+      "contributions": 2,
+      "avatar": "avatars/TanGuangZhi.png",
+      "url": "https://github.com/TanGuangZhi"
+    },
+    {
+      "name": "liuxsdev",
+      "github": "liuxsdev",
+      "contributions": 2,
+      "avatar": "avatars/liuxsdev.png",
+      "url": "https://github.com/liuxsdev"
+    },
+    {
+      "name": "raykr",
+      "github": "raykr",
+      "contributions": 2,
+      "avatar": "avatars/raykr.png",
+      "url": "https://github.com/raykr"
+    },
+    {
+      "name": "wasmetqall",
+      "github": "wasmetqall",
+      "contributions": 2,
+      "avatar": "avatars/wasmetqall.png",
+      "url": "https://github.com/wasmetqall"
+    },
+    {
+      "name": "Amniotic3",
+      "github": "Amniotic3",
+      "contributions": 1,
+      "avatar": "avatars/Amniotic3.png",
+      "url": "https://github.com/Amniotic3"
+    },
+    {
+      "name": "MaxUaLLM",
+      "github": "MaxUaLLM",
+      "contributions": 1,
+      "avatar": "avatars/MaxUaLLM.png",
+      "url": "https://github.com/MaxUaLLM"
+    },
+    {
+      "name": "MuneAkira6",
+      "github": "MuneAkira6",
+      "contributions": 1,
+      "avatar": "avatars/MuneAkira6.png",
+      "url": "https://github.com/MuneAkira6"
+    },
+    {
+      "name": "TenviLi",
+      "github": "TenviLi",
+      "contributions": 1,
+      "avatar": "avatars/TenviLi.png",
+      "url": "https://github.com/TenviLi"
+    },
+    {
+      "name": "Wings236",
+      "github": "Wings236",
+      "contributions": 1,
+      "avatar": "avatars/Wings236.png",
+      "url": "https://github.com/Wings236"
+    },
+    {
+      "name": "dofine",
+      "github": "dofine",
+      "contributions": 1,
+      "avatar": "avatars/dofine.png",
+      "url": "https://github.com/dofine"
+    },
+    {
+      "name": "kongmoumou",
+      "github": "kongmoumou",
+      "contributions": 1,
+      "avatar": "avatars/kongmoumou.png",
+      "url": "https://github.com/kongmoumou"
+    },
+    {
+      "name": "lancemyth-prog",
+      "github": "lancemyth-prog",
+      "contributions": 1,
+      "avatar": "avatars/lancemyth-prog.png",
+      "url": "https://github.com/lancemyth-prog"
+    },
+    {
+      "name": "liuxspro",
+      "github": "liuxspro",
+      "contributions": 1,
+      "avatar": "avatars/liuxspro.png",
+      "url": "https://github.com/liuxspro"
+    },
+    {
+      "name": "lychichem",
+      "github": "lychichem",
+      "contributions": 1,
+      "avatar": "avatars/lychichem.png",
+      "url": "https://github.com/lychichem"
+    },
+    {
+      "name": "risshun",
+      "github": "risshun",
+      "contributions": 1,
+      "avatar": "avatars/risshun.png",
+      "url": "https://github.com/risshun"
+    },
+    {
+      "name": "seiuneko",
+      "github": "seiuneko",
+      "contributions": 1,
+      "avatar": "avatars/seiuneko.png",
+      "url": "https://github.com/seiuneko"
+    },
+    {
+      "name": "with9",
+      "github": "with9",
+      "contributions": 1,
+      "avatar": "avatars/with9.png",
+      "url": "https://github.com/with9"
+    },
+    {
+      "name": "youka-sar",
+      "github": "youka-sar",
+      "contributions": 1,
+      "avatar": "avatars/youka-sar.png",
+      "url": "https://github.com/youka-sar"
+    }
+  ]
+}
